@@ -8,16 +8,18 @@
 </head>
 <body>
 
-  <!-- PRELOADER ARQUITECTURA DIGITAL / MICROXIP -->
+  <!-- PRELOADER -->
   <div id="virexo-preloader">
-    <div id="three-container"></div>
+    <!-- Àudio de fons (canvia el nom si el teu fitxer es diu diferent) -->
+    <audio id="bg-music" src="assets/Doug Maxwell_Media Right Productions - Inside a Computer Chip.mp3" preload="auto" loop></audio>
 
-    <!-- Capa d'enfosquiment progressiu -->
+    <!-- Botó discret per activar/desactivar el so -->
+    <button id="sound-toggle" type="button">SO: OFF</button>
+
+    <div id="three-container"></div>
     <div id="dark-overlay"></div>
 
-    <!-- El teu Logo -->
     <div id="logo-container">
-      <!-- CANVIA "logo-virexo.png" PEL NOM DEL TEU FITXER -->
       <img src="assets/logo-transparent.png" alt="Virexo Digital" class="custom-logo">
     </div>
   </div>

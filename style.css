@@ -11,6 +11,7 @@ body {
   overflow: hidden;
 }
 
+/* Contenidor principal del Preloader */
 #virexo-preloader {
   position: fixed;
   inset: 0;
@@ -22,7 +23,7 @@ body {
   transition: opacity 2.4s cubic-bezier(0.65, 0, 0.35, 1), visibility 2.4s;
 }
 
-/* Vinyeta fosca subtil als marges per donar look cinematogràfic d'agència */
+/* Vinyeta fosca subtil als marges per donar look d'agència */
 #virexo-preloader::after {
   content: "";
   position: absolute;
@@ -37,6 +38,31 @@ body {
   visibility: hidden;
 }
 
+/* Botó discret d'àudio a la cantonada superior dreta */
+#sound-toggle {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  z-index: 20;
+  background: rgba(5, 15, 30, 0.65);
+  color: #7ce8ff;
+  border: 1px solid rgba(0, 216, 255, 0.35);
+  padding: 8px 14px;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+}
+
+#sound-toggle:hover {
+  background: rgba(0, 216, 255, 0.15);
+  border-color: #00e5ff;
+}
+
+/* Contenidor del món 3D */
 #three-container {
   position: absolute;
   inset: 0;
@@ -80,6 +106,7 @@ body {
   filter: blur(0px);
 }
 
+/* Mida i acabat de la imatge del teu logo */
 .custom-logo {
   max-width: 280px;
   width: 65vw;
@@ -88,6 +115,7 @@ body {
   filter: drop-shadow(0 0 28px rgba(0, 210, 255, 0.3));
 }
 
+/* Contingut de la web */
 #main-content {
   min-height: 100vh;
   display: flex;
