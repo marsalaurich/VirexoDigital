@@ -1558,4 +1558,159 @@ footer {
   .logo-fons img {
     animation: none;
   }
+}.foot-legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.foot-legal a:hover {
+  color: var(--sky);
+}
+/* ---------- EQUIP ---------- */
+
+.partners {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: clamp(40px, 5vw, 80px);
+}
+
+.partner {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+  padding: clamp(16px, 2vw, 28px);
+  background: #0a0e14;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.partner:hover {
+  border-color: rgba(18, 158, 243, 0.55);
+}
+
+/* Foto a la part superior */
+.partner > img {
+  order: -1;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 12px;
+}
+
+/* Nom */
+.partner .name {
+  font-size: clamp(32px, 3.5vw, 52px);
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+.partner .name .serif-i {
+  color: var(--sky);
+}
+
+/* Especialitat */
+.partner .role {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: var(--sky);
+  text-transform: uppercase;
+}
+
+/* Descripció */
+.partner .bio {
+  margin-top: 12px;
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.65;
+  color: var(--dim);
+  max-width: none;
+}
+
+/* Mòbil */
+@media (max-width: 760px) {
+  .partners {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .partner > img {
+    aspect-ratio: 4 / 3;
+  }
+}
+.team .team-statement {
+  margin: clamp(32px, 5vw, 72px) 0 0;
+  padding: clamp(24px, 3vw, 40px);
+
+  max-width: none;
+  background: linear-gradient(
+    110deg,
+    rgba(1, 107, 247, 0.12),
+    rgba(255, 255, 255, 0.025)
+  );
+
+  border: 1px solid rgba(18, 158, 243, 0.2);
+  border-left: 4px solid var(--blue);
+  border-radius: 0 18px 18px 0;
+
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.team .team-statement .dim {
+  display: block;
+  margin-top: 12px;
+  max-width: 760px;
+
+  color: var(--dim);
+  font-size: clamp(16px, 1.5vw, 20px);
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: normal;
+}
+.team .team-statement {
+  width: 100%;
+  max-width: none;
+  margin: 40px 0 0;
+  padding: clamp(24px, 3vw, 36px);
+  box-sizing: border-box;
+
+  background: #0a0e14;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 4px solid #016bf7;
+  border-radius: 0 16px 16px 0;
+
+  color: #f5f8fc;
+  font-size: clamp(24px, 2.5vw, 34px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.team .team-statement .dim {
+  display: block;
+  max-width: 760px;
+  margin-top: 12px;
+
+  color: rgba(220, 232, 246, 0.75);
+  font-size: clamp(16px, 1.4vw, 20px);
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: normal;
+}
+
+@media (max-width: 760px) {
+  .team .team-statement {
+    margin-top: 24px;
+    padding: 20px;
+  }
 }

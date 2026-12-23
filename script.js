@@ -203,11 +203,6 @@
             });
         }
 
-        /* franja tipogràfica en moviment */
-        gsap.fromTo("#strip-inner", { xPercent: 0 }, {
-          xPercent: -28, ease: "none",
-          scrollTrigger: { trigger: ".strip", start: "top bottom", end: "bottom top", scrub: 0.6 }
-        });
 
         /* aparicions suaus en fer scroll */
         gsap.utils.toArray("[data-reveal]").forEach(function (el) {
