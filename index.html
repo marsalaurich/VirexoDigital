@@ -1,36 +1,418 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ca">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Virexo Digital</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Virexo Digital — agència de màrqueting de Girona. Meta Ads, Google Ads, webs, xarxes socials i SEO per a negocis que volen clients, sense vendre fum." />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <title>Virexo Digital — Que et trobin quan et busquen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-head" id="site-head">
+      <div class="head-inner">
+        <a class="head-logo" href="#inici" aria-label="Virexo Digital — inici">
+          <img src="assets/logo-transparent.png" alt="Virexo" />
+        </a>
+        <nav class="head-nav" aria-label="Principal">
+          <a href="#serveis">Serveis</a>
+          <a href="#proces">Com treballem</a>
+          <a href="#equip">Equip</a>
+          <a href="#faq">Preguntes</a>
+          <a href="#contacte">Contacte</a>
+        </nav>
+        <a class="head-cta" href="#pla">Configura el teu pla ↗</a>
+        <button class="burger" id="burger" aria-label="Obre el menú" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+      </div>
+    </header>
 
-  <!-- PRELOADER -->
-  <div id="virexo-preloader">
-    <!-- Àudio de fons (canvia el nom si el teu fitxer es diu diferent) -->
-    <audio id="bg-music" src="assets/Doug Maxwell_Media Right Productions - Inside a Computer Chip.mp3" preload="auto" loop></audio>
-
-    <!-- Botó discret per activar/desactivar el so -->
-    <button id="sound-toggle" type="button">SO: OFF</button>
-
-    <div id="three-container"></div>
-    <div id="dark-overlay"></div>
-
-    <div id="logo-container">
-      <img src="assets/logo-transparent.png" alt="Virexo Digital" class="custom-logo">
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav aria-label="Menú mòbil">
+        <a href="#serveis"><small>01</small>Serveis</a>
+        <a href="#proces"><small>02</small>Com treballem</a>
+        <a href="#pla"><small>03</small>El teu pla</a>
+        <a href="#equip"><small>04</small>Equip</a>
+        <a href="#faq"><small>05</small>Preguntes</a>
+        <a href="#contacte"><small>06</small>Contacte</a>
+      </nav>
+      <div class="menu-contact">
+        <a href="https://wa.me/34660187649" target="_blank" rel="noopener">WhatsApp&nbsp;<strong>+34 660 187 649</strong></a>
+        <a href="mailto:info@virexodigital.es">Correu&nbsp;<strong>info@virexodigital.es</strong></a>
+        <a href="https://www.instagram.com/virexo_digital" target="_blank" rel="noopener">Instagram&nbsp;<strong>@virexo_digital</strong></a>
+      </div>
     </div>
-  </div>
 
-  <!-- CONTINGUT DE LA TEVA WEB -->
-  <main id="main-content">
-    <h2>Benvingut a Virexo Digital</h2>
-    <p>El contingut de la pàgina web ja està llest.</p>
-  </main>
+    <main>
+      <!-- HERO -->
+      <header class="hero" id="inici">
+        <div class="wrap">
+          <div class="hero-meta" data-hero>
+            <span>Agència de màrqueting — <b>Girona</b></span>
+            <span>Marçal Aurich &amp; Arnau Casas</span>
+          </div>
+          <div class="hero-stage">
+            <div class="logo-fons" aria-hidden="true">
+              <img src="assets/logo-transparent.png" alt="" />
+            </div>
+            <h1>
+              <span class="line"><span>Que et trobin</span></span>
+              <span class="line"><span>quan et <span class="serif-i">busquen.</span></span></span>
+            </h1>
+          </div>
+          <div class="hero-lower">
+            <p class="hero-lead" data-hero>
+              Som Virexo Digital, una agència de Girona de dos socis. Fem
+              <strong>Meta Ads, Google Ads, webs, xarxes socials i SEO</strong>
+              per a negocis que volen clients — trucades, reserves i vendes.
+              Sense vendre fum.
+            </p>
+            <div class="hero-actions" data-hero>
+              <a class="btn" href="#pla">Configura el teu pla <span class="arr">↗</span></a>
+              <a class="btn btn-line" href="https://wa.me/34660187649" target="_blank" rel="noopener">WhatsApp directe</a>
+            </div>
+          </div>
+          <div class="hero-services" data-hero aria-label="Serveis">
+            <span>Meta Ads</span><i>—</i><span>Google Ads</span><i>—</i><span>Webs</span><i>—</i><span>Xarxes socials</span><i>—</i><span>SEO</span>
+          </div>
+        </div>
+      </header>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="script.js"></script>
-</body>
+      <!-- MANIFEST -->
+      <section class="manifesto">
+        <div class="wrap">
+          <p class="kicker" data-reveal>El nostre criteri</p>
+          <p class="manifesto-text" id="manifesto-text">No necessites «estar a internet». Necessites que quan algú busca el que vens, et trobi a tu, entengui en segons per què tu, i et pugui contactar sense fricció. Tot el que fem — cada anunci, cada pàgina, cada publicació — existeix per a això.</p>
+          <div class="manifesto-sub">
+            <p data-reveal><strong>Sense plantilles.</strong> Dissenyem i construïm cada web a mida, amb codi propi: ràpida, segura i impossible de confondre amb la de la teva competència.</p>
+            <p data-reveal><strong>Sense intermediaris.</strong> Parles amb els dos propietaris de l'agència. Qui et respon és qui pensa la teva estratègia i construeix la teva feina.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="strip" aria-hidden="true">
+        <div class="strip-inner" id="strip-inner">
+          <span>Sense vendre fum — </span><span class="fill">Sense vendre fum — </span><span>Sense vendre fum — </span><span class="fill">Sense vendre fum — </span>
+        </div>
+      </div>
+
+      <!-- SERVEIS -->
+      <section class="services" id="serveis">
+        <div class="wrap">
+          <div class="services-head">
+            <div>
+              <p class="kicker" data-reveal>Serveis</p>
+              <h2 data-reveal>Cinc serveis,<br />un sol <span class="serif-i blue">objectiu.</span></h2>
+            </div>
+            <p data-reveal>No venem de tot. Fem cinc coses i les connectem perquè cada canal empenyi cap al mateix lloc: el teu telèfon. Toca cada servei per veure què inclou.</p>
+          </div>
+
+          <ul class="svc-list">
+            <li class="svc open">
+              <button class="svc-btn" aria-expanded="true">
+                <span class="svc-num">/ 01</span>
+                <span class="svc-title">Webs</span>
+                <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span>
+              </button>
+              <div class="svc-body">
+                <div class="svc-body-inner">
+                  <span></span>
+                  <p class="svc-desc">La teva web és on aterra tot: l'anunci, la cerca, l'Instagram. La dissenyem i la desenvolupem <strong>a mida i amb codi propi</strong>, pensada perquè la visita entengui què fas i et contacti en menys d'un minut.</p>
+                  <ul class="svc-includes">
+                    <li>Disseny a mida, sense plantilles</li>
+                    <li>Botigues online i reserves</li>
+                    <li>Formularis i WhatsApp directe</li>
+                    <li>Velocitat i base tècnica SEO</li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="svc">
+              <button class="svc-btn" aria-expanded="false">
+                <span class="svc-num">/ 02</span>
+                <span class="svc-title">Meta Ads</span>
+                <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span>
+              </button>
+              <div class="svc-body">
+                <div class="svc-body-inner">
+                  <span></span>
+                  <p class="svc-desc">Anuncis a Instagram i Facebook per arribar a la gent de la teva zona abans que et busqui. <strong>Segmentació local, creativitats fetes per a tu</strong> i mesura de cada euro: saps què entra i què surt.</p>
+                  <ul class="svc-includes">
+                    <li>Campanyes locals i de captació</li>
+                    <li>Creativitats: foto, vídeo i disseny</li>
+                    <li>Remarketing a qui ja t'ha vist</li>
+                    <li>Informe clar, sense argot</li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="svc">
+              <button class="svc-btn" aria-expanded="false">
+                <span class="svc-num">/ 03</span>
+                <span class="svc-title">Google Ads</span>
+                <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span>
+              </button>
+              <div class="svc-body">
+                <div class="svc-body-inner">
+                  <span></span>
+                  <p class="svc-desc">Quan algú busca exactament el que vens, ja té la intenció de comprar. Et posem <strong>davant d'aquesta cerca</strong> i mesurem trucades, formularis i vendes, no només clics.</p>
+                  <ul class="svc-includes">
+                    <li>Campanyes de cerca</li>
+                    <li>Anuncis locals a Google Maps</li>
+                    <li>Mesura de conversions real</li>
+                    <li>Optimització contínua del pressupost</li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="svc">
+              <button class="svc-btn" aria-expanded="false">
+                <span class="svc-num">/ 04</span>
+                <span class="svc-title">Xarxes socials</span>
+                <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span>
+              </button>
+              <div class="svc-body">
+                <div class="svc-body-inner">
+                  <span></span>
+                  <p class="svc-desc">Un Instagram que genera confiança i consultes, no publicacions per omplir el calendari. <strong>Estratègia primer</strong>: què publicar, per a qui i amb quin objectiu.</p>
+                  <ul class="svc-includes">
+                    <li>Estratègia de contingut</li>
+                    <li>Reels i disseny de publicacions</li>
+                    <li>Calendari editorial</li>
+                    <li>Perfil optimitzat per contactar</li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="svc">
+              <button class="svc-btn" aria-expanded="false">
+                <span class="svc-num">/ 05</span>
+                <span class="svc-title">SEO</span>
+                <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span>
+              </button>
+              <div class="svc-body">
+                <div class="svc-body-inner">
+                  <span></span>
+                  <p class="svc-desc">Posicionament perquè Google t'entengui i et mostri quan toca — també sense pagar anuncis. <strong>Base tècnica sòlida</strong>, contingut que respon el que la gent busca i presència local cuidada.</p>
+                  <ul class="svc-includes">
+                    <li>SEO tècnic i velocitat</li>
+                    <li>Contingut orientat a cerques</li>
+                    <li>Posicionament local</li>
+                    <li>Fitxa de Google optimitzada</li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PROCÉS -->
+      <section class="process" id="proces">
+        <div class="wrap">
+          <div class="process-grid">
+            <div class="process-intro">
+              <p class="kicker" data-reveal>Com treballem</p>
+              <h2 data-reveal>Quatre passos, sense <span class="serif-i blue">reunions infinites.</span></h2>
+              <p data-reveal>Ni informes que ningú llegeix ni projectes que s'eternitzen. Un mètode clar des del primer dia, amb un responsable amb nom i cognoms a cada pas.</p>
+            </div>
+            <ol class="steps" id="steps">
+              <span class="steps-progress" id="steps-progress" aria-hidden="true"></span>
+              <li class="step" data-reveal>
+                <span class="n">01</span>
+                <h3>Escoltem i analitzem</h3>
+                <p>Entrem al teu negoci: què vens, a qui, i què fa la competència. Si no veiem clar que podem ajudar-te, t'ho diem abans de cobrar-te res.</p>
+              </li>
+              <li class="step" data-reveal>
+                <span class="n">02</span>
+                <h3>Dissenyem l'estratègia</h3>
+                <p>Triem els canals que tenen sentit per a tu — web, anuncis, xarxes, SEO o una combinació — i definim què mesurarem per saber si funciona.</p>
+              </li>
+              <li class="step" data-reveal>
+                <span class="n">03</span>
+                <h3>Construïm i llancem</h3>
+                <p>Desenvolupem la web, preparem el contingut i activem les campanyes. Tu aproves cada pas sense haver de perseguir ningú.</p>
+              </li>
+              <li class="step" data-reveal>
+                <span class="n">04</span>
+                <h3>Mesurem i millorem</h3>
+                <p>Revisem resultats, ajustem el que no rendeix i potenciem el que sí. El màrqueting bo és iteració, no un cop de sort.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONFIGURADOR -->
+      <section class="config" id="pla">
+        <div class="wrap">
+          <p class="kicker" data-reveal>El teu pla</p>
+          <h2 data-reveal>Digues-nos què vols.<br />Et muntem el <span class="serif-i">pla.</span></h2>
+          <p class="config-lead" data-reveal>Dues preguntes i tindràs una primera proposta escrita a la dreta. Envia-la'ns per WhatsApp amb un toc: el missatge ja surt redactat, tu només l'has d'enviar.</p>
+
+          <div class="config-grid">
+            <div>
+              <div class="q-block">
+                <p class="q-label">Pregunta 01</p>
+                <p class="q-title">Quin és el teu objectiu principal?</p>
+                <div class="options" id="goal-options" role="group" aria-label="Objectiu principal">
+                  <button class="option on" data-goal="vendes" aria-pressed="true"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Vendre més</button>
+                  <button class="option" data-goal="reserves" aria-pressed="false"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Rebre reserves</button>
+                  <button class="option" data-goal="trucades" aria-pressed="false"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Trucades i WhatsApps</button>
+                  <button class="option" data-goal="visibilitat" aria-pressed="false"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Donar-me a conèixer</button>
+                </div>
+              </div>
+              <div class="q-block">
+                <p class="q-label">Pregunta 02</p>
+                <p class="q-title">Com estàs ara mateix?</p>
+                <div class="options" id="state-options" role="group" aria-label="Situació actual">
+                  <button class="option" data-state="sense-web" aria-pressed="false"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>No tinc web</button>
+                  <button class="option" data-state="web-fluixa" aria-pressed="false"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Tinc web, però no em porta clients</button>
+                  <button class="option" data-state="xarxes-parades" aria-pressed="false"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Xarxes parades o sense rumb</button>
+                  <button class="option" data-state="ads" aria-pressed="false"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Ja faig publicitat</button>
+                  <button class="option" data-state="zero" aria-pressed="false"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Començo de zero</button>
+                </div>
+              </div>
+            </div>
+
+            <article class="plan" aria-live="polite">
+              <div class="plan-head">
+                <img src="assets/plan-mark.png" alt="Virexo" />
+                <span>Primera proposta</span>
+              </div>
+              <div id="plan-body"></div>
+              <div class="plan-actions">
+                <a class="btn" id="send-whatsapp" href="https://wa.me/34660187649" target="_blank" rel="noopener">Enviar el pla per WhatsApp <span class="arr">↗</span></a>
+                <a class="btn btn-line" id="send-email" href="mailto:info@virexodigital.es">Enviar-lo per correu</a>
+                <button class="btn btn-line" id="copy-plan" type="button">Copiar el text del pla</button>
+                <p class="copy-status" id="copy-status" role="status"></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EQUIP -->
+      <section class="team" id="equip">
+        <div class="wrap">
+          <p class="kicker" data-reveal>Equip</p>
+          <h2 data-reveal>Dos socis.<br /><span class="serif-i blue">Zero intermediaris.</span></h2>
+
+          <div class="partners">
+            <article class="partner" data-reveal>
+              <h3 class="name">Arnau <span class="serif-i">Casas</span></h3>
+              <div>
+                <p class="role">Soci</p>
+                <p class="bio">Copropietari de Virexo Digital. La teva feina no passa per mans externes: qui la pensa és qui respon dels resultats.</p>
+              </div>
+            </article>
+            <article class="partner" data-reveal>
+              <h3 class="name">Marçal <span class="serif-i">Aurich</span></h3>
+              <div>
+                <p class="role">Soci · Desenvolupador multiplataforma</p>
+                <p class="bio">Copropietari de Virexo Digital i desenvolupador. Les webs de l'agència es construeixen a casa, amb codi propi.</p>
+              </div>
+            </article>
+          </div>
+
+          <p class="team-statement" data-reveal>
+            Virexo Digital és dels dos. <span class="dim">Quan ens escrius, et respon un dels propietaris — la mateixa persona que pensarà la teva estratègia i construirà la teva web.</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- PREGUNTES -->
+      <section id="faq">
+        <div class="wrap">
+          <div class="faq-grid">
+            <div class="faq-side">
+              <p class="kicker" data-reveal>Preguntes</p>
+              <h2 data-reveal>El que tothom ens <span class="serif-i blue">pregunta.</span></h2>
+              <p data-reveal>Si la teva pregunta no hi és, escriu-nos directament per <a href="https://wa.me/34660187649" target="_blank" rel="noopener">WhatsApp</a> o a <a href="mailto:info@virexodigital.es">info@virexodigital.es</a>. Contestem nosaltres.</p>
+            </div>
+            <div class="faq-list">
+              <div class="faq-item" data-reveal>
+                <button class="faq-q" aria-expanded="false">Quant costa una web?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></button>
+                <div class="faq-a"><p>Depèn del que necessitis: no és el mateix una web de presentació que una botiga online amb reserves. Per això primer escoltem el projecte i després et passem un pressupost tancat, sense sorpreses a mitja feina.</p></div>
+              </div>
+              <div class="faq-item" data-reveal>
+                <button class="faq-q" aria-expanded="false">Feu servir plantilles?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></button>
+                <div class="faq-a"><p>No. Dissenyem i desenvolupem cada web a mida, amb codi propi. Això vol dir una web més ràpida, més segura i que no s'assembla a la de la teva competència.</p></div>
+              </div>
+              <div class="faq-item" data-reveal>
+                <button class="faq-q" aria-expanded="false">Només treballeu a Girona?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></button>
+                <div class="faq-a"><p>Som de Girona i ens agrada conèixer els negocis de prop, però treballem online amb clients de qualsevol lloc. Les reunions, per videotrucada o cafè, com prefereixis.</p></div>
+              </div>
+              <div class="faq-item" data-reveal>
+                <button class="faq-q" aria-expanded="false">Puc contractar només un servei?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></button>
+                <div class="faq-a"><p>Sí. Pots començar només amb la web, només amb anuncis o només amb les xarxes. Et recomanarem la combinació que tingui sentit per al teu objectiu, sense vendre't res que no necessitis.</p></div>
+              </div>
+              <div class="faq-item" data-reveal>
+                <button class="faq-q" aria-expanded="false">Com comencem?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span></button>
+                <div class="faq-a"><p>Fes servir el <a href="#pla">configurador d'aquesta pàgina</a> i envia'ns el pla per WhatsApp amb un toc, o escriu-nos directament al <a href="tel:+34660187649">+34 660 187 649</a> o a <a href="mailto:info@virexodigital.es">info@virexodigital.es</a>. T'ho aterrem al teu cas, sense compromís.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTE -->
+      <section class="contact" id="contacte">
+        <div class="wrap">
+          <p class="kicker" data-reveal>Contacte</p>
+          <h2 data-reveal>Parlem<span class="serif-i">-ne?</span></h2>
+          <p class="contact-lead" data-reveal>Explica'ns què vols aconseguir i et direm, amb franquesa, si et podem ajudar i com. Et respon un dels dos socis.</p>
+          <div class="contact-rows">
+            <a class="contact-row" data-reveal href="https://wa.me/34660187649" target="_blank" rel="noopener">
+              <span class="label">WhatsApp / Telèfon</span>
+              <span class="value">+34 660 187 649</span>
+              <span class="arr">↗</span>
+            </a>
+            <a class="contact-row" data-reveal href="mailto:info@virexodigital.es">
+              <span class="label">Correu</span>
+              <span class="value">info@virexodigital.es</span>
+              <span class="arr">↗</span>
+            </a>
+            <a class="contact-row" data-reveal href="https://www.instagram.com/virexo_digital" target="_blank" rel="noopener">
+              <span class="label">Instagram</span>
+              <span class="value">@virexo_digital</span>
+              <span class="arr">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-top">
+          <div>
+            <span class="logo"><img src="assets/logo-transparent.png" alt="Virexo" /></span>
+            <p class="colophon">Virexo Digital és una agència de màrqueting de Girona, propietat dels seus dos socis. Meta Ads, Google Ads, webs, xarxes socials i SEO.</p>
+          </div>
+          <nav class="foot-links" aria-label="Peu de pàgina">
+            <a href="#serveis">Serveis</a>
+            <a href="#proces">Com treballem</a>
+            <a href="#pla">El teu pla</a>
+            <a href="#equip">Equip</a>
+            <a href="#faq">Preguntes</a>
+            <a href="tel:+34660187649">+34 660 187 649</a>
+            <a href="mailto:info@virexodigital.es">info@virexodigital.es</a>
+          </nav>
+        </div>
+        <div class="foot-meta">
+          <span>© <span id="year">2026</span> Virexo Digital — Girona</span>
+          <span>Que et trobin quan et busquen</span>
+          <a href="#inici">Torna a dalt ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>
