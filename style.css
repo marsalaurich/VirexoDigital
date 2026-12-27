@@ -46,16 +46,30 @@
   --mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
-* {
+
+/* CORREGIT: l'asterisc (*) en lloc del guió (-) */
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* Evita que iOS/Android facin zoom estrany en girar el mòbil */
 html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   scroll-behavior: smooth;
   overflow-x: clip;
 }
+
+/* Evita el ressaltat gris al tocar botons en mòbils */
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
 
 body {
   background: var(--black);
@@ -2266,4 +2280,167 @@ footer {
   .cookie-panel-actions { display: grid; grid-template-columns: 1fr 1fr; }
   .cookie-settings-toggle { grid-column: 1 / -1; }
   .cookie-button, .cookie-settings-toggle { width: 100%; }
+}
+
+/* =========================================================
+   ADAPTACIÓ TOTAL MULTIPLATAFORMA I TOTES LES PANTALLES
+   ========================================================= */
+
+/* Safari: backdrop-filter a les etiquetes de les fotos */
+.project-shot figcaption {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* Menú mòbil: alçada real en iOS Safari / Android Chrome */
+.mobile-menu {
+  height: 100vh;
+  height: 100dvh;
+}
+
+/* Tàctils: evita que el :hover es quedi "enganxat" al tocar */
+@media (hover: none) {
+  .btn:hover,
+  .social-icon:hover,
+  .contact-whatsapp:hover,
+  .whatsapp-float:hover {
+    transform: none;
+  }
+
+  .project-shot:hover img {
+    transform: none;
+  }
+
+  .svc-btn:hover .svc-title {
+    transform: none;
+  }
+
+  .whatsapp-float:hover::after {
+    opacity: 0;
+  }
+}
+
+/* Pantalles grans / Ultrawide (més de 1600px) */
+@media (min-width: 1600px) {
+  .wrap,
+  .head-inner {
+    max-width: 1560px;
+  }
+}
+
+/* Tauletes i portàtils petits (fins a 1024px) */
+@media (max-width: 1024px) {
+  .process-intro,
+  .plan,
+  .faq-side {
+    position: static;
+  }
+}
+
+/* Mòbils i tauletes en vertical (fins a 768px) */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  /* Equip en 1 sola columna */
+  .partners {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Títols que no desborden */
+  h2 {
+    font-size: clamp(32px, 8vw, 52px);
+  }
+
+  .contact h2 {
+    font-size: clamp(44px, 12vw, 96px);
+  }
+
+  .svc-title {
+    font-size: clamp(26px, 7vw, 44px);
+  }
+
+  .manifesto-text {
+    font-size: clamp(24px, 6.2vw, 38px);
+  }
+
+  .strip-inner {
+    font-size: clamp(44px, 11vw, 88px);
+  }
+
+  /* Targetes i seccions amb marges més còmodes */
+  .project-showcase {
+    border-radius: 18px;
+    padding: 16px;
+  }
+
+  .plan {
+    padding: 24px 20px;
+  }
+}
+
+/* Mòbils petits (320px - 480px) */
+@media (max-width: 480px) {
+  :root {
+    --pad: 16px;
+  }
+
+  /* Botons que poden ocupar 2 línies si el text és llarg */
+  .btn {
+    white-space: normal;
+    text-align: center;
+    padding: 14px 20px;
+    min-height: 50px;
+    font-size: 15px;
+  }
+
+  .hero-actions {
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  /* Botó flotant de WhatsApp més discret */
+  .whatsapp-float {
+    width: 54px;
+    height: 54px;
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .whatsapp-float svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* Peu de pàgina ben alineat */
+  .foot-links {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .foot-meta {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  /* Menú mòbil en pantalles curtes o estretes */
+  .mobile-menu {
+    padding-top: 90px;
+  }
+
+  .mobile-menu nav a {
+    font-size: clamp(28px, 9vw, 40px);
+  }
+
+  /* Logo de la secció Projectes */
+  .project-identity {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
 }
