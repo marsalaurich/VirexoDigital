@@ -169,7 +169,7 @@
   };
   var CHANNELS = CHANNEL_COPY[language] || CHANNEL_COPY.ca;
 
-  var currentGoal = "vendes";
+  var currentGoal = null;
   var currentChannels = [];
 
   var planBody = document.getElementById("plan-body");
@@ -201,7 +201,9 @@
       lines.push(T.businessLine + business);
     }
 
-    lines.push(T.goalLine + GOALS[currentGoal].label);
+    if (currentGoal){
+      lines.push(T.goalLine + GOALS[currentGoal].label)
+    };
 
     if (currentChannels.length) {
       lines.push(
@@ -233,14 +235,19 @@
 
     var html = "<h3>" + T.planTitle + "</h3>";
 
-    html +=
-      '<p class="recommendation">' +
-      businessText +
-      T.goalSentence + "<strong>" +
-      GOALS[currentGoal].label.toLowerCase() +
-      ".</strong> " +
-      GOALS[currentGoal].insight +
-      "</p>";
+    if (currentGoal) {
+  html +=
+    '<p class="recommendation">' +
+    businessText +
+    T.goalSentence + "<strong>" +
+    GOALS[currentGoal].label.toLowerCase() +
+    ".</strong> " +
+    GOALS[currentGoal].insight +
+    "</p>";
+} else {
+  html +=
+    '<p class="recommendation">' + businessText + T.goalSentence + "<strong>…</strong></p>";
+}
 
     var channelInsights = currentChannels.map(function (key) {
       return CHANNELS[key].insight;
@@ -263,8 +270,9 @@
     mailLink.href =
       "mailto:info@virexodigital.es?subject=" +
       encodeURIComponent(
-        T.mailSubject + GOALS[currentGoal].label
-      ) +
+        T.mailSubject + (currentGoal ? GOALS[currentGoal].label : "")
+
+        ) +
       "&body=" +
       encodeURIComponent(text);
 

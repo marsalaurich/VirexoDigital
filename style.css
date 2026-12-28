@@ -503,6 +503,7 @@ body.menu-open .mobile-menu {
 
 /* PORTADA */
 
+
 .hero {
   padding: clamp(110px, 11vw, 155px) 0 0;
   overflow: clip;
@@ -559,18 +560,21 @@ body.menu-open .mobile-menu {
 .hero-lower {
   position: relative;
   z-index: 2;
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-  gap: clamp(32px, 6vw, 96px);
-  margin-top: clamp(28px, 4vw, 56px);
-  align-items: end;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: clamp(20px, 3vw, 40px);
+  margin-top: clamp(24px, 3.2vw, 44px);
 }
 
 .hero-lead {
-  font-size: clamp(19px, 2.1vw, 23px);
-  line-height: 1.55;
+  flex: 1 1 560px;
+  max-width: 72ch;
+  margin: 0;
+  font-size: clamp(16px, 1.45vw, 19px);
+  line-height: 1.5;
   color: var(--dim);
-  max-width: 560px;
 }
 
 .hero-lead strong {
@@ -581,9 +585,24 @@ body.menu-open .mobile-menu {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 14px;
-  justify-self: end;
+  flex-shrink: 0;
 }
+
+@media (max-width: 860px) {
+  .hero-lower {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 auto;
+  }
+}
+
+
+
 
 .hero-services {
   margin-top: clamp(64px, 9vw, 116px);
@@ -602,20 +621,6 @@ body.menu-open .mobile-menu {
 .hero-services i {
   color: var(--blue);
   font-style: normal;
-}
-
-@media (max-width: 860px) {
-  .hero-lower {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-actions {
-    justify-self: start;
-  }
-
-  .hero-actions .btn {
-    flex: 1 1 auto;
-  }
 }
 
 /* LOGO DE FONS */
