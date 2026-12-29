@@ -2448,3 +2448,10 @@ footer {
     gap: 10px;
   }
 }
+
+/* Ajustos mòbil 2026-12-29 */
+@media (max-width: 640px) {
+  .legal-head { flex-wrap: wrap; row-gap: 10px; }
+  .wa-float, .whatsapp-float { width: 52px; height: 52px; right: 14px; bottom: 14px; }
+  .cookie-banner, .cookie-consent, #cookie-banner { max-height: 72vh; overflow-y: auto; }
+}
